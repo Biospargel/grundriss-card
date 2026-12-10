@@ -328,11 +328,16 @@ describe("Werte", () => {
     expect(html(mount("grundriss-chip", { entities: ["sensor.b"] }, h))).toContain("~5.1");
   });
 
-  it("skaliert mit der Kartenbreite (Plan-Einheiten)", () => {
+  it("skaliert mit der Kartenbreite (Plan-Einheiten), innerhalb lesbarer Grenzen", () => {
     const h = makeHass([entity("sensor.b", "5")]);
-    const small = html(mount("grundriss-chip", { vbw: 800, fu: 30, entities: ["sensor.b"] }, h, 400));
+    const mid1 = html(mount("grundriss-chip", { vbw: 800, fu: 18, entities: ["sensor.b"] }, h, 500));
+    const mid2 = html(mount("grundriss-chip", { vbw: 800, fu: 18, entities: ["sensor.b"] }, h, 600));
+    expect(mid1).toContain("font:600 11.3px");
+    expect(mid2).toContain("font:600 13.5px");
+    // sehr schmale/breite Karten werden auf eine lesbare Pixelgröße begrenzt (9–15px)
+    const small = html(mount("grundriss-chip", { vbw: 800, fu: 30, entities: ["sensor.b"] }, h, 100));
     const big = html(mount("grundriss-chip", { vbw: 800, fu: 30, entities: ["sensor.b"] }, h, 800));
-    expect(small).toContain("font:600 15.0px");
-    expect(big).toContain("font:600 30.0px");
+    expect(small).toContain("font:600 9.0px");
+    expect(big).toContain("font:600 15.0px");
   });
 });
