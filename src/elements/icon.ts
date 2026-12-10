@@ -43,19 +43,26 @@ export class GrundrissIcon extends GrundrissElement<IconConfig> {
     if (label) this.setAttribute("aria-label", label);
 
     if (u && c.su) {
-      const S = c.su * u;
-      const F = (c.fu ?? c.su * 0.75) * u;
+      // S/F in Pixel begrenzt, damit ein breiter Grundriss Symbole/Schrift nicht unleserlich groß werden laesst.
+      const S = Math.max(14, Math.min(c.su * u, 34));
+      const F = Math.max(9, Math.min((c.fu ?? c.su * 0.75) * u, 15));
       const plain = valueParts(hass, fmt, c.values, true);
       const unavailable = !st || st.state === "unavailable";
       const color = !c.entity ? "#93a0ad" : on ? "var(--state-active-color,#ffc107)" : unavailable ? "#7a828c" : "#5b9bd5";
+      const pad = (S * 0.16).toFixed(1);
       this.shadowRoot!.innerHTML = `<style>
         ${HOST}
-        .w{display:flex;align-items:center;gap:${(S * 0.15).toFixed(1)}px}
+        .w{display:inline-flex;align-items:center;gap:${(S * 0.18).toFixed(1)}px;padding:${pad}px ${(S * 0.32).toFixed(1)}px ${pad}px ${pad}px;
+          border-radius:999px;background:rgba(18,22,28,.72);border:1px solid rgba(255,255,255,.12);box-shadow:0 1px 4px rgba(0,0,0,.35);
+          transition:background .25s,box-shadow .25s,border-color .25s}
+        .w.on{border-color:var(--state-active-color,#ffc107);box-shadow:0 0 ${(S * 0.3).toFixed(1)}px rgba(255,193,7,.5)}
+        .w.hot{background:#ffc107;border-color:#ffc107;box-shadow:0 0 ${(S * 0.35).toFixed(1)}px rgba(255,193,7,.75)}
         .i{width:${S.toFixed(1)}px;height:${S.toFixed(1)}px;flex:none;display:grid;place-items:center}
-        .i ha-state-icon,.i ha-icon{--mdc-icon-size:${S.toFixed(1)}px;color:${color};opacity:${unavailable && c.entity ? 0.6 : 1};filter:drop-shadow(0 0 ${hot ? "4px rgba(255,193,7,.9)" : "2px rgba(0,0,0,.9)"})}
+        .i ha-state-icon,.i ha-icon{--mdc-icon-size:${S.toFixed(1)}px;color:${hot ? "#1a1300" : color};opacity:${unavailable && c.entity ? 0.6 : 1};filter:drop-shadow(0 0 2px rgba(0,0,0,.9))}
         .n{position:absolute;left:${(S * 0.78).toFixed(1)}px;top:${(-S * 0.2).toFixed(1)}px;font:700 ${(S * 0.42).toFixed(1)}px/1 var(--ha-font-family-body, Roboto, sans-serif);color:#3ecf9a;text-shadow:0 0 2px #000}
         ${plainCss(F, c.stack !== false)}
-      </style><div class="w"><div class="i"></div>${plain.length ? `<div class="vals">${plain.join("")}</div>` : ""}</div>${badge}`;
+        .w.hot .vals{color:#1a1300;text-shadow:none}
+      </style><div class="w ${esc(hot ? "hot" : on ? "on" : "")}"><div class="i"></div>${plain.length ? `<div class="vals">${plain.join("")}</div>` : ""}</div>${badge}`;
     } else {
       this.shadowRoot!.innerHTML = `<style>
       ${HOST}

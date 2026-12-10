@@ -18,9 +18,15 @@ export class GrundrissChip extends GrundrissElement<ChipConfig> {
     const u = this._u();
     const fmt = this._fmt.bind(this);
     if (u && c.fu) {
+      // In Pixel begrenzt, damit ein breiter Grundriss die Schrift nicht unleserlich groß werden laesst.
+      const F = Math.max(9, Math.min(c.fu * u, 15));
       const parts = valueParts(hass, fmt, list, true);
       this.style.display = parts.length ? "" : "none";
-      this.shadowRoot!.innerHTML = `<style>${HOST}${plainCss(c.fu * u, c.stack !== false)}</style><div class="vals">${parts.join("")}</div>`;
+      this.shadowRoot!.innerHTML = `<style>${HOST}
+        .w{display:inline-flex;padding:${(F * 0.22).toFixed(1)}px ${(F * 0.4).toFixed(1)}px;border-radius:999px;
+          background:rgba(18,22,28,.72);border:1px solid rgba(255,255,255,.12);box-shadow:0 1px 4px rgba(0,0,0,.35)}
+        ${plainCss(F, c.stack !== false)}
+      </style><div class="w"><div class="vals">${parts.join("")}</div></div>`;
       return;
     }
     const parts = valueParts(hass, fmt, list);

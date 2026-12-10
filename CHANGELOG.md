@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1
+- Fix: `grundriss-icon`/`grundriss-chip` liefen auf jedem per Editor exportierten Dashboard über den skalierten Pfad (vbw/su/fu), der bisher ganz ohne Hintergrund-Badge war und Schrift/Icon unbegrenzt mit der Kartenbreite mitwachsen ließ – auf breiten Dashboards wurde Text dadurch unleserlich groß und überlappte Türen/Wände
+- Beide bekommen jetzt die gleiche abgerundete Badge-Optik (Hintergrund, Rahmen, Leuchten bei „an"/Alarm) wie der bisherige Fallback-Stil, plus eine sinnvolle Pixel-Obergrenze (Icon 14–34px, Schrift 9–15px)
+
 ## 1.1.0
 - Eigenes Projekt-Icon (README, `assets/icon.png`) sowie Favicon und Kopfzeilen-Logo im Editor
 - Schriftart überall an Home Assistant angeglichen (`var(--ha-font-family-body)` statt fest verdrahtetem Roboto)
