@@ -1,6 +1,11 @@
+<img src="assets/icon.png" alt="" width="64" height="64" align="left">
+
 # Grundriss Card
 
 Interaktive Grundrisse für Home Assistant: Räume, Lampen, Türen/Fenster, Sensor-Chips und Bewegungskegel als `picture-elements`-Karte – gebaut mit einem grafischen Editor.
+
+<br clear="left">
+
 
 Sprache: Deutsch und Englisch (folgt der HA-Sprache).
 

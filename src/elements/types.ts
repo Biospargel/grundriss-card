@@ -89,6 +89,10 @@ export interface OpenConfig extends BaseConfig {
   vert?: boolean;
   /** Entität mit der maximalen Offen-Dauer in Minuten; ab dann blinkt das Fenster */
   limit?: string;
+  /** Breite des Plans in Plan-Einheiten; zusammen mit fu skaliert die Rollladen-Beschriftung mit dem Grundriss */
+  vbw?: number;
+  /** Schriftgröße der Rollladen-Beschriftung in Plan-Einheiten (überschreibt den Automatik-Wert) */
+  fu?: number;
 }
 
 export interface ConeConfig extends BaseConfig {

@@ -801,7 +801,8 @@ function cardFor(fl){
       style: {...pos(c.x, c.y), width: r1((vert ? t : c.w) / vb[2] * 100) + "%", height: r1((vert ? c.w : t) / vb[3] * 100) + "%"}};
     if(c.entity) el.entity = c.entity; if(c.type === "opening") el.kind = "opening";
     if(c.entity && c.type === "window" && fl.limitEntity) el.limit = fl.limitEntity;
-    if(c.cover){ el.cover = c.cover; el.vert = vert; el.tap_action = {action: "more-info", entity: c.cover}; el.hold_action = {action: "more-info", entity: c.entity || c.cover}; }
+    if(c.cover){ el.cover = c.cover; el.vert = vert; el.tap_action = {action: "more-info", entity: c.cover}; el.hold_action = {action: "more-info", entity: c.entity || c.cover};
+      el.vbw = vb[2]; el.fu = r1(fontU(fl)); }
     return el;
   });
   const cones = fl.items.filter(i => hasCone(i) && i.cone && i.entity && i.cone.show !== "off").map(it => { const C = ctr(it), r = it.cone.range || 250;

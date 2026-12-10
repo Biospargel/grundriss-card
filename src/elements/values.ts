@@ -40,7 +40,7 @@ const STACK_CSS = `.chip{flex-direction:column;align-items:flex-start;gap:0;padd
         .v + .v{padding-left:0;border-left:0;margin-top:2px;padding-top:2px;border-top:1px solid rgba(255,255,255,.12);width:100%}`;
 
 /** Schlichte Darstellung: Text ohne Hintergrund, durch feinen Schatten lesbar. */
-export const plainCss = (F: number, stack: boolean): string => `.vals{display:flex;flex-direction:${stack ? "column" : "row"};gap:${stack ? 0 : (F * 0.4).toFixed(1)}px;font:600 ${F.toFixed(1)}px/1.15 Roboto, Arial, sans-serif;font-variant-numeric:tabular-nums;color:#e3e8ee;
+export const plainCss = (F: number, stack: boolean): string => `.vals{display:flex;flex-direction:${stack ? "column" : "row"};gap:${stack ? 0 : (F * 0.4).toFixed(1)}px;font:600 ${F.toFixed(1)}px/1.15 var(--ha-font-family-body, Roboto, sans-serif);font-variant-numeric:tabular-nums;color:#e3e8ee;
         text-shadow:0 0 2px #000,0 0 4px rgba(0,0,0,.85);white-space:nowrap}
       .v{display:flex;align-items:center;gap:${(F * 0.1).toFixed(1)}px;height:${(F * 1.15).toFixed(1)}px}
       .v ha-icon{--mdc-icon-size:${F.toFixed(1)}px;filter:drop-shadow(0 0 2px #000)}`;

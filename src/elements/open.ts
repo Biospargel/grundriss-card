@@ -105,13 +105,19 @@ export class GrundrissOpen extends GrundrissElement<OpenConfig> {
       .w.on .s{opacity:.85}
       .w.long .g{background:#ff7043;box-shadow:0 0 8px 2px rgba(255,112,67,.8);animation:bl 1.1s ease-in-out infinite}
       .m{position:absolute;${vert ? "top:50%;left:calc(100% + 3px);transform:translateY(-50%)" : "left:50%;top:calc(100% + 3px);transform:translateX(-50%)"};display:flex;align-items:center;gap:2px;
-        font:600 11px/1 Roboto, Arial, sans-serif;color:#cfd8dc;text-shadow:0 0 2px #000;white-space:nowrap;pointer-events:none}
-      .m ha-icon{--mdc-icon-size:15px;color:#90a4ae;filter:drop-shadow(0 0 2px #000)}
+        font:600 clamp(9px, var(--m-fs, 11px), 16px)/1 var(--ha-font-family-body, Roboto, sans-serif);color:#cfd8dc;text-shadow:0 0 2px #000;white-space:nowrap;pointer-events:none}
+      .m ha-icon{--mdc-icon-size:clamp(12px, var(--m-is, 15px), 22px);color:#90a4ae;filter:drop-shadow(0 0 2px #000)}
       .w.cl .m ha-icon{color:#ffc107}
       @keyframes bl{50%{opacity:.15}}
       @media (prefers-reduced-motion:reduce){.s,.g{transition:none}.w.long .g{animation:none}}
     </style><div class="w"><div class="g"></div><div class="s"></div><div class="m"><ha-icon icon="mdi:roller-shade"></ha-icon><span class="p"></span></div></div>`;
     }
+    // Beschriftung wächst mit dem Grundriss (wie bei grundriss-icon), bleibt aber per `fu` änderbar;
+    // ohne vbw/fu Rückfall auf die bisherige feste Größe – damit hängt sie nicht mehr in Tür oder Wand.
+    const u = this._u();
+    const fs = u && c.fu ? c.fu * u : 11;
+    this.style.setProperty("--m-fs", `${fs.toFixed(1)}px`);
+    this.style.setProperty("--m-is", `${(fs * 1.36).toFixed(1)}px`);
     let closed = 0;
     if (cover) {
       const p = cover.attributes.current_position;

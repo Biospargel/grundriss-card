@@ -38,7 +38,7 @@ export class GrundrissRoom extends GrundrissElement<RoomConfig> {
       :host{display:block;width:100%;height:100%;pointer-events:none}
       svg{width:100%;height:100%;display:block;overflow:visible}
       .r{fill:rgba(100,181,246,.24);animation:p 2.6s ease-in-out infinite}
-      text{font:700 ${fs}px Roboto, Arial, sans-serif;fill:#90caf9;paint-order:stroke;stroke:rgba(0,0,0,.75);stroke-width:${(fs * 0.16).toFixed(1)}px;animation:p 2.6s ease-in-out infinite}
+      text{font:700 ${fs}px var(--ha-font-family-body, Roboto, sans-serif);fill:#90caf9;paint-order:stroke;stroke:rgba(0,0,0,.75);stroke-width:${(fs * 0.16).toFixed(1)}px;animation:p 2.6s ease-in-out infinite}
       @keyframes p{50%{opacity:.4}}
       @media (prefers-reduced-motion:reduce){.r,text{animation:none}}
     </style><svg viewBox="${x} ${y} ${w} ${h}" preserveAspectRatio="none" aria-hidden="true"><path class="r" shape-rendering="crispEdges" d="${esc(c.d)}"/>${label.length >= 2 ? `<text x="${Number(label[0])}" y="${Number(label[1])}" text-anchor="middle" dominant-baseline="middle">${esc(t(hass, "ventilate"))}</text>` : ""}</svg>`;
