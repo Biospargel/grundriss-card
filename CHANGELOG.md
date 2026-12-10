@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.3
+- `autocomplete="off"` und ein eindeutiger `name` für die Felder „Dashboard" und „Token" im Editor-Menü, damit der Browser dort keine fremden/eigenen Autofill-Werte einsetzt
+
 ## 1.1.2
 - Icon-Badges (ohne Werte daneben) sind jetzt echte Kreise statt leicht ovaler Formen (Polsterung war zuvor rechtsseitig für Text reserviert, auch ohne Text)
 - Flacherer, weniger "glänzender" Look: der farbige Blur-Glow bei "an"/Alarm ist einer satten, flächigen Füllfarbe gewichen (näher an Home Assistants eigenen Badges), statt dunklem Hintergrund + leuchtendem Rand

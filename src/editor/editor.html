@@ -61,8 +61,8 @@
     <button class="btn" id="btnUndoSave" disabled>Letztes Speichern rückgängig</button>
     <button class="btn danger" id="btnReset">Auf Startstand zurücksetzen</button>
   </div>
-  <div class="field" style="margin-bottom:8px"><label for="setDash">Dashboard</label><input id="setDash" placeholder="leer = Standard-Dashboard"></div>
-  <div class="field" style="margin-bottom:8px"><label for="setToken">Token</label><input id="setToken" type="password" placeholder="nur nötig, wenn Verbindung sonst nicht klappt (gilt nur für diese Sitzung)"></div>
+  <div class="field" style="margin-bottom:8px"><label for="setDash">Dashboard</label><input id="setDash" name="grundriss-dashboard-url-path" autocomplete="off" placeholder="leer = Standard-Dashboard"></div>
+  <div class="field" style="margin-bottom:8px"><label for="setToken">Token</label><input id="setToken" name="grundriss-ha-token" type="password" autocomplete="off" placeholder="nur nötig, wenn Verbindung sonst nicht klappt (gilt nur für diese Sitzung)"></div>
   <p class="hint">Ein Langzeit-Token erstellst du im HA-Profil unter „Sicherheit“. Normalerweise brauchst du keins. Es wird nicht gespeichert und gilt nur, bis du den Tab schließt.</p>
   <textarea id="ioText" spellcheck="false" placeholder="Hier erscheint Export / hier einfügen zum Import"></textarea>
   <div class="row" style="justify-content:flex-end;margin-top:8px">
