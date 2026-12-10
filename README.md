@@ -4,6 +4,8 @@ Interaktive Grundrisse für Home Assistant: Räume, Lampen, Türen/Fenster, Sens
 
 Sprache: Deutsch und Englisch (folgt der HA-Sprache).
 
+![Grundriss-Editor mit Beispielhaus](assets/editor-screenshot.png)
+
 ## Installation
 1. HACS / Marketplace → Dashboard → „Add from link" → URL dieses Repos.
 2. Herunterladen, Home Assistant neu laden.
