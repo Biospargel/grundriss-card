@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2
+- Icon-Badges (ohne Werte daneben) sind jetzt echte Kreise statt leicht ovaler Formen (Polsterung war zuvor rechtsseitig für Text reserviert, auch ohne Text)
+- Flacherer, weniger "glänzender" Look: der farbige Blur-Glow bei "an"/Alarm ist einer satten, flächigen Füllfarbe gewichen (näher an Home Assistants eigenen Badges), statt dunklem Hintergrund + leuchtendem Rand
+
 ## 1.1.1
 - Fix: `grundriss-icon`/`grundriss-chip` liefen auf jedem per Editor exportierten Dashboard über den skalierten Pfad (vbw/su/fu), der bisher ganz ohne Hintergrund-Badge war und Schrift/Icon unbegrenzt mit der Kartenbreite mitwachsen ließ – auf breiten Dashboards wurde Text dadurch unleserlich groß und überlappte Türen/Wände
 - Beide bekommen jetzt die gleiche abgerundete Badge-Optik (Hintergrund, Rahmen, Leuchten bei „an"/Alarm) wie der bisherige Fallback-Stil, plus eine sinnvolle Pixel-Obergrenze (Icon 14–34px, Schrift 9–15px)

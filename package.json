@@ -1,6 +1,6 @@
 {
   "name": "grundriss-card",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Interaktiver Grundriss für Home Assistant: Karten-Elemente für picture-elements plus grafischer Editor",
   "private": false,
   "license": "MIT",
