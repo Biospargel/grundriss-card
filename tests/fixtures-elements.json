@@ -1,0 +1,1189 @@
+[
+ {
+  "type": "custom:grundriss-room",
+  "entity": "binary_sensor.beispiel_1",
+  "d": "M574 32h184v8h-184zM574 40h184v8h-184zM574 48h184v8h-184zM574 56h184v8h-184zM574 64h184v8h-184zM574 72h184v8h-184zM574 80h184v8h-184zM574 88h184v8h-184zM574 96h184v8h-184zM574 104h184v8h-184zM574 112h184v8h-184zM574 120h184v8h-184zM574 128h184v8h-184zM574 136h184v8h-184zM574 144h184v8h-184zM574 152h184v8h-184zM574 160h184v8h-184zM574 168h184v8h-184zM574 176h184v8h-184zM574 184h184v8h-184zM574 192h184v8h-184zM574 200h184v8h-184zM574 208h184v8h-184zM574 216h184v8h-184zM574 224h184v8h-184zM574 232h184v8h-184zM574 240h184v8h-184zM574 248h184v8h-184zM574 256h184v8h-184zM574 264h184v8h-184zM574 272h184v8h-184zM574 280h184v8h-184zM574 288h184v8h-184zM574 296h184v8h-184zM574 304h184v8h-184zM574 312h184v8h-184zM574 320h184v8h-184zM574 328h184v8h-184zM574 336h184v8h-184zM574 344h184v8h-184zM574 352h184v8h-184zM574 360h184v8h-184zM574 368h184v8h-184zM574 376h184v8h-184zM574 384h184v8h-184zM574 392h184v8h-184zM574 400h184v8h-184zM574 408h184v8h-184zM574 416h184v8h-184zM574 424h184v8h-184zM574 432h184v8h-184zM574 440h184v8h-184zM574 448h8v8h-8zM670 448h88v8h-88z",
+  "vb": [
+   -10,
+   -120,
+   825,
+   1061
+  ],
+  "label": [
+   666.4,
+   242.1,
+   27.2
+  ],
+  "style": {
+   "left": "0%",
+   "top": "0%",
+   "width": "100%",
+   "height": "100%",
+   "transform": "none",
+   "pointer-events": "none"
+  }
+ },
+ {
+  "type": "custom:grundriss-chip",
+  "vbw": 825,
+  "fu": 27.2,
+  "entities": [
+   "sensor.beispiel_2",
+   "sensor.beispiel_3"
+  ],
+  "size": 11,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "style": {
+   "left": "86.1%",
+   "top": "54.1%",
+   "transform": "translate(-50%,-100%)"
+  }
+ },
+ {
+  "type": "custom:grundriss-icon",
+  "vbw": 825,
+  "su": 36.3,
+  "fu": 27.2,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "size": 20,
+  "hide": true,
+  "style": {
+   "left": "93.5%",
+   "top": "24%",
+   "transform": "translate(-100%,-50%)"
+  },
+  "entity": "switch.beispiel_4",
+  "icon": "mdi:home-battery"
+ },
+ {
+  "type": "custom:grundriss-icon",
+  "vbw": 825,
+  "su": 18.2,
+  "fu": 27.2,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "size": 10,
+  "hide": true,
+  "style": {
+   "left": "58.2%",
+   "top": "59.9%",
+   "transform": "translate(0,-50%)"
+  },
+  "entity": "sensor.beispiel_5",
+  "icon": "mdi:meter-electric",
+  "values": [
+   {
+    "entity": "sensor.beispiel_6",
+    "color": "#ffd54f"
+   }
+  ]
+ },
+ {
+  "type": "custom:grundriss-icon",
+  "vbw": 825,
+  "su": 18.2,
+  "fu": 27.2,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "size": 10,
+  "hide": true,
+  "style": {
+   "left": "58.2%",
+   "top": "64.5%",
+   "transform": "translate(0,-50%)"
+  },
+  "entity": "sensor.beispiel_7",
+  "icon": "mdi:solar-power-variant",
+  "values": [
+   {
+    "entity": "sensor.beispiel_8",
+    "color": "#ffd54f"
+   }
+  ]
+ },
+ {
+  "type": "custom:grundriss-icon",
+  "vbw": 825,
+  "su": 36.3,
+  "fu": 27.2,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "size": 20,
+  "hide": true,
+  "style": {
+   "left": "58.2%",
+   "top": "84.9%",
+   "transform": "translate(0,-50%)"
+  },
+  "entity": "switch.beispiel_9",
+  "icon": "mdi:server",
+  "values": [
+   {
+    "entity": "sensor.beispiel_11",
+    "color": "#b0bec5"
+   }
+  ]
+ },
+ {
+  "type": "custom:grundriss-icon",
+  "vbw": 825,
+  "su": 36.3,
+  "fu": 27.2,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "none"
+  },
+  "size": 20,
+  "hide": true,
+  "style": {
+   "left": "93.5%",
+   "top": "43.4%",
+   "transform": "translate(-100%,-50%)"
+  },
+  "entity": "sensor.beispiel_12",
+  "title": "Waschmaschine",
+  "icon": "mdi:washing-machine",
+  "values": [
+   "sensor.beispiel_13"
+  ]
+ },
+ {
+  "type": "custom:grundriss-room",
+  "entity": "binary_sensor.beispiel_14",
+  "d": "M22 487h232v8h-232zM270 487h488v8h-488zM22 495h232v8h-232zM270 495h488v8h-488zM22 503h736v8h-736zM22 511h736v8h-736zM22 519h736v8h-736zM22 527h736v8h-736zM22 535h736v8h-736zM22 543h736v8h-736zM22 551h736v8h-736zM22 559h736v8h-736zM22 567h736v8h-736zM22 575h736v8h-736zM22 583h232v8h-232zM270 583h488v8h-488zM22 591h232v8h-232zM270 591h488v8h-488zM22 599h232v8h-232zM270 599h488v8h-488zM22 607h232v8h-232zM406 607h352v8h-352zM22 615h232v8h-232zM406 615h352v8h-352zM22 623h232v8h-232zM406 623h352v8h-352zM22 631h232v8h-232zM406 631h352v8h-352zM22 639h232v8h-232zM406 639h352v8h-352zM22 647h232v8h-232zM398 647h360v8h-360zM22 655h232v8h-232zM398 655h360v8h-360zM22 663h232v8h-232zM398 663h360v8h-360zM22 671h232v8h-232zM398 671h360v8h-360zM22 679h232v8h-232zM398 679h360v8h-360zM22 687h232v8h-232zM398 687h360v8h-360zM22 695h232v8h-232zM398 695h360v8h-360zM22 703h232v8h-232zM398 703h360v8h-360zM22 711h232v8h-232zM406 711h352v8h-352zM22 719h232v8h-232zM406 719h352v8h-352zM22 727h232v8h-232zM406 727h352v8h-352zM22 735h232v8h-232zM406 735h352v8h-352zM22 743h232v8h-232zM406 743h352v8h-352zM22 751h232v8h-232zM406 751h352v8h-352zM22 759h232v8h-232zM406 759h352v8h-352zM22 767h232v8h-232zM406 767h352v8h-352zM22 775h232v8h-232zM406 775h352v8h-352zM22 783h232v8h-232zM406 783h352v8h-352zM22 791h232v8h-232zM406 791h352v8h-352z",
+  "vb": [
+   -10,
+   -225,
+   835,
+   1265
+  ],
+  "label": [
+   399.2,
+   634.6,
+   27.6
+  ],
+  "style": {
+   "left": "0%",
+   "top": "0%",
+   "width": "100%",
+   "height": "100%",
+   "transform": "none",
+   "pointer-events": "none"
+  }
+ },
+ {
+  "type": "custom:grundriss-room",
+  "entity": "binary_sensor.beispiel_15",
+  "d": "M22 31h120v8h-120zM318 31h440v8h-440zM22 39h736v8h-736zM22 47h736v8h-736zM22 55h736v8h-736zM22 63h736v8h-736zM22 71h736v8h-736zM22 79h736v8h-736zM22 87h736v8h-736zM22 95h736v8h-736zM22 103h736v8h-736zM22 111h736v8h-736zM22 119h736v8h-736zM22 127h736v8h-736zM22 135h736v8h-736zM22 143h736v8h-736zM22 151h736v8h-736zM22 159h736v8h-736zM22 167h736v8h-736zM22 175h736v8h-736zM22 183h736v8h-736zM22 191h736v8h-736zM22 199h736v8h-736zM22 207h736v8h-736zM22 215h736v8h-736zM22 223h736v8h-736zM22 231h736v8h-736zM22 239h736v8h-736zM22 247h736v8h-736zM22 255h736v8h-736zM22 263h736v8h-736zM22 271h736v8h-736zM22 279h736v8h-736zM22 287h736v8h-736zM22 295h736v8h-736zM22 303h736v8h-736zM22 311h736v8h-736zM22 319h736v8h-736zM22 327h736v8h-736zM22 335h736v8h-736zM22 343h736v8h-736zM22 351h736v8h-736zM22 359h736v8h-736zM22 367h736v8h-736zM22 375h736v8h-736zM22 383h736v8h-736zM22 391h736v8h-736zM22 399h736v8h-736zM22 407h736v8h-736zM22 415h736v8h-736zM22 423h736v8h-736zM22 431h736v8h-736zM22 439h736v8h-736zM22 447h72v8h-72zM182 447h304v8h-304zM574 447h184v8h-184z",
+  "vb": [
+   -10,
+   -225,
+   835,
+   1265
+  ],
+  "label": [
+   391,
+   243,
+   27.6
+  ],
+  "style": {
+   "left": "0%",
+   "top": "0%",
+   "width": "100%",
+   "height": "100%",
+   "transform": "none",
+   "pointer-events": "none"
+  }
+ },
+ {
+  "type": "custom:grundriss-cone",
+  "entity": "binary_sensor.beispiel_16",
+  "dir": -135,
+  "angle": 110,
+  "show": "active",
+  "style": {
+   "left": "67.7%",
+   "top": "93.7%",
+   "width": "35.9%",
+   "height": "23.7%",
+   "pointer-events": "none"
+  }
+ },
+ {
+  "type": "custom:grundriss-cone",
+  "entity": "binary_sensor.beispiel_17",
+  "dir": 130,
+  "angle": 110,
+  "show": "active",
+  "style": {
+   "left": "75.4%",
+   "top": "57.3%",
+   "width": "61.1%",
+   "height": "40.3%",
+   "pointer-events": "none"
+  }
+ },
+ {
+  "type": "custom:grundriss-cone",
+  "entity": "binary_sensor.beispiel_18",
+  "dir": 200,
+  "angle": 110,
+  "show": "active",
+  "style": {
+   "left": "90.1%",
+   "top": "79.1%",
+   "width": "62.3%",
+   "height": "41.1%",
+   "pointer-events": "none"
+  }
+ },
+ {
+  "type": "custom:grundriss-open",
+  "tap_action": {
+   "action": "more-info"
+  },
+  "style": {
+   "left": "38.9%",
+   "top": "82.7%",
+   "width": "6%",
+   "height": "1.1%"
+  },
+  "entity": "binary_sensor.beispiel_19"
+ },
+ {
+  "type": "custom:grundriss-open",
+  "entity": "binary_sensor.beispiel_20",
+  "tap_action": {
+   "action": "more-info"
+  },
+  "kind": "door",
+  "w": 85,
+  "t": 34,
+  "rot": 0,
+  "swing": "l",
+  "side": "o",
+  "style": {
+   "left": "56.3%",
+   "top": "82.7%",
+   "width": "10.2%",
+   "height": "2.7%"
+  }
+ },
+ {
+  "type": "custom:grundriss-open",
+  "entity": "binary_sensor.beispiel_21",
+  "tap_action": {
+   "action": "more-info"
+  },
+  "kind": "door",
+  "w": 85,
+  "t": 34,
+  "rot": 0,
+  "swing": "l",
+  "side": "i",
+  "style": {
+   "left": "24%",
+   "top": "19%",
+   "width": "10.2%",
+   "height": "2.7%"
+  }
+ },
+ {
+  "type": "custom:grundriss-icon",
+  "vbw": 835,
+  "su": 36.7,
+  "fu": 27.6,
+  "tap_action": {
+   "action": "toggle"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "size": 20,
+  "hide": false,
+  "style": {
+   "left": "31.1%",
+   "top": "34.8%"
+  },
+  "entity": "light.beispiel_22",
+  "group": [
+   "light.beispiel_23",
+   "light.beispiel_24"
+  ],
+  "title": "3 × Deckenlampe",
+  "icon": "mdi:ceiling-light"
+ },
+ {
+  "type": "custom:grundriss-icon",
+  "vbw": 835,
+  "su": 36.7,
+  "fu": 27.6,
+  "tap_action": {
+   "action": "toggle"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "size": 20,
+  "hide": true,
+  "style": {
+   "left": "47.9%",
+   "top": "16.2%"
+  },
+  "entity": "switch.beispiel_25",
+  "title": "Außenlampe",
+  "icon": "mdi:outdoor-lamp"
+ },
+ {
+  "type": "custom:grundriss-icon",
+  "vbw": 835,
+  "su": 36.7,
+  "fu": 27.6,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "none"
+  },
+  "size": 20,
+  "hide": true,
+  "style": {
+   "left": "7.2%",
+   "top": "17.6%",
+   "transform": "translate(-50%,-100%)"
+  },
+  "entity": "binary_sensor.beispiel_26",
+  "title": "Bewegungsmelder",
+  "icon": "mdi:motion-sensor"
+ },
+ {
+  "type": "custom:grundriss-chip",
+  "vbw": 835,
+  "fu": 27.6,
+  "entities": [
+   "sensor.beispiel_27",
+   "sensor.beispiel_28"
+  ],
+  "size": 11,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "style": {
+   "left": "31.5%",
+   "top": "66%",
+   "transform": "translate(-100%,-50%)"
+  }
+ },
+ {
+  "type": "custom:grundriss-chip",
+  "vbw": 835,
+  "fu": 25.1,
+  "entities": [
+   "sensor.beispiel_29"
+  ],
+  "size": 10,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "style": {
+   "left": "3.5%",
+   "top": "73.2%",
+   "transform": "translate(0,-50%)"
+  }
+ },
+ {
+  "type": "custom:grundriss-icon",
+  "vbw": 835,
+  "su": 29.4,
+  "fu": 27.6,
+  "tap_action": {
+   "action": "popup"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "size": 16,
+  "hide": true,
+  "style": {
+   "left": "49.5%",
+   "top": "68%",
+   "transform": "translate(0,-50%)"
+  },
+  "entity": "switch.beispiel_30",
+  "group": [
+   "switch.beispiel_31"
+  ],
+  "title": "2 × Steckdose",
+  "icon": "mdi:power-socket-de"
+ },
+ {
+  "type": "custom:grundriss-icon",
+  "vbw": 835,
+  "su": 27.6,
+  "fu": 27.6,
+  "tap_action": {
+   "action": "toggle"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "size": 15,
+  "hide": true,
+  "style": {
+   "left": "55.7%",
+   "top": "89.7%"
+  },
+  "entity": "switch.beispiel_32",
+  "title": "Deckenlampe",
+  "icon": "mdi:outdoor-lamp"
+ },
+ {
+  "type": "custom:grundriss-icon",
+  "vbw": 835,
+  "su": 20.2,
+  "fu": 27.6,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "none"
+  },
+  "size": 11,
+  "hide": true,
+  "style": {
+   "left": "67.7%",
+   "top": "93.7%"
+  },
+  "entity": "binary_sensor.beispiel_16",
+  "title": "Bewegungsmelder",
+  "icon": "mdi:motion-sensor"
+ },
+ {
+  "type": "custom:grundriss-icon",
+  "vbw": 835,
+  "su": 23.9,
+  "fu": 27.6,
+  "tap_action": {
+   "action": "confirm"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "size": 13,
+  "hide": true,
+  "style": {
+   "left": "47.9%",
+   "top": "84%",
+   "transform": "translate(-50%,0)"
+  },
+  "entity": "input_boolean.beispiel_33",
+  "title": "Briefkasten",
+  "icon": "mdi:mailbox",
+  "values": [
+   "sensor.beispiel_34"
+  ],
+  "highlight": true
+ },
+ {
+  "type": "custom:grundriss-chip",
+  "vbw": 835,
+  "fu": 30.1,
+  "entities": [
+   {
+    "entity": "sensor.beispiel_36",
+    "icon": "mdi:fridge"
+   }
+  ],
+  "size": 12,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "style": {
+   "left": "3.5%",
+   "top": "58.5%",
+   "transform": "translate(0,-50%)"
+  }
+ },
+ {
+  "type": "custom:grundriss-chip",
+  "vbw": 835,
+  "fu": 25.1,
+  "entities": [
+   "binary_sensor.beispiel_37"
+  ],
+  "size": 10,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "style": {
+   "left": "3.5%",
+   "top": "76.3%",
+   "transform": "translate(0,-50%)"
+  }
+ },
+ {
+  "type": "custom:grundriss-chip",
+  "vbw": 835,
+  "fu": 25.1,
+  "entities": [
+   "sensor.beispiel_38",
+   "sensor.beispiel_39"
+  ],
+  "size": 10,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "style": {
+   "left": "86.2%",
+   "top": "28.1%"
+  }
+ },
+ {
+  "type": "custom:grundriss-icon",
+  "vbw": 835,
+  "su": 36.7,
+  "fu": 27.6,
+  "tap_action": {
+   "action": "popup"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "size": 20,
+  "hide": false,
+  "style": {
+   "left": "73.1%",
+   "top": "81.3%",
+   "transform": "translate(-50%,-100%)"
+  },
+  "entity": "switch.beispiel_40",
+  "title": "Steckdose",
+  "icon": "mdi:star-four-points"
+ },
+ {
+  "type": "custom:grundriss-icon",
+  "vbw": 835,
+  "su": 36.7,
+  "fu": 27.6,
+  "tap_action": {
+   "action": "toggle"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "size": 20,
+  "hide": false,
+  "style": {
+   "left": "62.3%",
+   "top": "68%"
+  },
+  "entity": "switch.beispiel_41",
+  "title": "Hängelampe",
+  "icon": "mdi:ceiling-light-multiple"
+ },
+ {
+  "type": "custom:grundriss-icon",
+  "vbw": 835,
+  "su": 36.7,
+  "fu": 27.6,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "none"
+  },
+  "size": 20,
+  "hide": false,
+  "style": {
+   "left": "75.4%",
+   "top": "55.9%",
+   "transform": "translate(-50%,0)"
+  },
+  "entity": "binary_sensor.beispiel_17",
+  "title": "Bewegungsmelder",
+  "icon": "mdi:motion-sensor"
+ },
+ {
+  "type": "custom:grundriss-icon",
+  "vbw": 835,
+  "su": 36.7,
+  "fu": 27.6,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "none"
+  },
+  "size": 20,
+  "hide": false,
+  "style": {
+   "left": "92.3%",
+   "top": "79.1%",
+   "transform": "translate(-100%,-50%)"
+  },
+  "entity": "binary_sensor.beispiel_18",
+  "title": "Bewegungsmelder",
+  "icon": "mdi:motion-sensor"
+ },
+ {
+  "type": "custom:grundriss-room",
+  "entity": "binary_sensor.beispiel_42",
+  "d": "M22 33h328v8h-328zM22 41h328v8h-328zM22 49h328v8h-328zM22 57h328v8h-328zM22 65h328v8h-328zM22 73h328v8h-328zM22 81h328v8h-328zM22 89h328v8h-328zM22 97h328v8h-328zM22 105h328v8h-328zM22 113h328v8h-328zM22 121h328v8h-328zM22 129h328v8h-328zM22 137h328v8h-328zM22 145h328v8h-328zM22 153h328v8h-328zM22 161h328v8h-328zM22 169h328v8h-328zM22 177h328v8h-328zM22 185h328v8h-328zM22 193h328v8h-328zM22 201h328v8h-328zM22 209h328v8h-328zM22 217h328v8h-328zM22 225h328v8h-328zM22 233h328v8h-328zM22 241h328v8h-328zM22 249h328v8h-328zM22 257h328v8h-328zM22 265h328v8h-328zM22 273h328v8h-328zM22 281h328v8h-328zM22 289h328v8h-328zM22 297h328v8h-328zM22 305h328v8h-328zM22 313h328v8h-328zM22 321h328v8h-328zM22 329h328v8h-328zM22 337h328v8h-328zM22 345h328v8h-328zM22 353h328v8h-328zM22 361h328v8h-328zM22 369h328v8h-328zM22 377h328v8h-328zM22 385h328v8h-328zM22 393h328v8h-328zM22 401h328v8h-328zM22 409h328v8h-328zM22 417h328v8h-328zM22 425h328v8h-328zM22 433h328v8h-328zM22 441h328v8h-328z",
+  "vb": [
+   -10,
+   -175,
+   820,
+   1126
+  ],
+  "label": [
+   186,
+   241,
+   27.1
+  ],
+  "style": {
+   "left": "0%",
+   "top": "0%",
+   "width": "100%",
+   "height": "100%",
+   "transform": "none",
+   "pointer-events": "none"
+  }
+ },
+ {
+  "type": "custom:grundriss-room",
+  "entity": "binary_sensor.beispiel_43",
+  "d": "M22 481h200v8h-200zM22 489h200v8h-200zM22 497h200v8h-200zM22 505h200v8h-200zM22 513h200v8h-200zM22 521h200v8h-200zM22 529h200v8h-200zM22 537h200v8h-200zM22 545h200v8h-200zM22 553h200v8h-200zM22 561h200v8h-200zM22 569h200v8h-200zM22 577h200v8h-200zM22 585h200v8h-200zM22 593h200v8h-200zM22 601h200v8h-200zM22 609h200v8h-200zM22 617h200v8h-200zM22 625h200v8h-200zM22 633h200v8h-200zM22 641h200v8h-200zM22 649h200v8h-200zM22 657h200v8h-200zM22 665h200v8h-200zM22 673h200v8h-200zM22 681h200v8h-200zM22 689h200v8h-200zM22 697h200v8h-200zM22 705h200v8h-200zM22 713h200v8h-200zM22 721h200v8h-200zM22 729h200v8h-200zM22 737h200v8h-200zM22 745h200v8h-200zM22 753h200v8h-200zM22 761h200v8h-200zM22 769h200v8h-200zM22 777h200v8h-200zM22 785h200v8h-200zM22 793h200v8h-200z",
+  "vb": [
+   -10,
+   -175,
+   820,
+   1126
+  ],
+  "label": [
+   122,
+   641,
+   27.1
+  ],
+  "style": {
+   "left": "0%",
+   "top": "0%",
+   "width": "100%",
+   "height": "100%",
+   "transform": "none",
+   "pointer-events": "none"
+  }
+ },
+ {
+  "type": "custom:grundriss-room",
+  "entity": "binary_sensor.beispiel_44",
+  "d": "M238 633h272v8h-272zM238 641h272v8h-272zM238 649h272v8h-272zM238 657h272v8h-272zM238 665h272v8h-272zM238 673h272v8h-272zM238 681h272v8h-272zM238 689h272v8h-272zM238 697h272v8h-272zM238 705h272v8h-272zM238 713h272v8h-272zM238 721h272v8h-272zM238 729h272v8h-272zM238 737h272v8h-272zM238 745h272v8h-272zM238 753h272v8h-272zM238 761h272v8h-272zM238 769h272v8h-272zM238 777h272v8h-272zM238 785h272v8h-272zM238 793h272v8h-272z",
+  "vb": [
+   -10,
+   -175,
+   820,
+   1126
+  ],
+  "label": [
+   374,
+   717,
+   27.1
+  ],
+  "style": {
+   "left": "0%",
+   "top": "0%",
+   "width": "100%",
+   "height": "100%",
+   "transform": "none",
+   "pointer-events": "none"
+  }
+ },
+ {
+  "type": "custom:grundriss-open",
+  "tap_action": {
+   "action": "more-info",
+   "entity": "cover.beispiel_45"
+  },
+  "style": {
+   "left": "24.4%",
+   "top": "16.9%",
+   "width": "22%",
+   "height": "1.2%"
+  },
+  "entity": "binary_sensor.beispiel_46",
+  "cover": "cover.beispiel_45",
+  "vert": false,
+  "hold_action": {
+   "action": "more-info",
+   "entity": "binary_sensor.beispiel_46"
+  }
+ },
+ {
+  "type": "custom:grundriss-open",
+  "tap_action": {
+   "action": "more-info"
+  },
+  "style": {
+   "left": "17.1%",
+   "top": "88.5%",
+   "width": "14.6%",
+   "height": "1.2%"
+  },
+  "entity": "binary_sensor.beispiel_47"
+ },
+ {
+  "type": "custom:grundriss-open",
+  "tap_action": {
+   "action": "more-info"
+  },
+  "style": {
+   "left": "48.8%",
+   "top": "88.5%",
+   "width": "14.6%",
+   "height": "1.2%"
+  },
+  "entity": "binary_sensor.beispiel_48"
+ },
+ {
+  "type": "custom:grundriss-open",
+  "entity": "binary_sensor.beispiel_49",
+  "tap_action": {
+   "action": "more-info"
+  },
+  "kind": "door",
+  "w": 85,
+  "t": 16,
+  "rot": 0,
+  "swing": "l",
+  "side": "i",
+  "style": {
+   "left": "40.9%",
+   "top": "71%",
+   "width": "10.4%",
+   "height": "1.4%"
+  }
+ },
+ {
+  "type": "custom:grundriss-open",
+  "entity": "binary_sensor.beispiel_50",
+  "tap_action": {
+   "action": "more-info"
+  },
+  "kind": "door",
+  "w": 85,
+  "t": 28,
+  "rot": 180,
+  "swing": "l",
+  "side": "i",
+  "style": {
+   "left": "39%",
+   "top": "57.1%",
+   "width": "10.4%",
+   "height": "2.5%"
+  }
+ },
+ {
+  "type": "custom:grundriss-open",
+  "entity": "binary_sensor.beispiel_51",
+  "tap_action": {
+   "action": "more-info"
+  },
+  "kind": "door",
+  "w": 85,
+  "t": 16,
+  "rot": 90,
+  "swing": "l",
+  "side": "i",
+  "style": {
+   "left": "29.4%",
+   "top": "63.1%",
+   "width": "2%",
+   "height": "7.5%"
+  }
+ },
+ {
+  "type": "custom:grundriss-chip",
+  "vbw": 820,
+  "fu": 19.7,
+  "entities": [
+   "sensor.beispiel_52",
+   "sensor.beispiel_53",
+   "sensor.beispiel_54"
+  ],
+  "size": 8,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "style": {
+   "left": "44%",
+   "top": "27.5%",
+   "transform": "translate(-100%,-50%)"
+  }
+ },
+ {
+  "type": "custom:grundriss-icon",
+  "vbw": 820,
+  "su": 36.1,
+  "fu": 27.1,
+  "tap_action": {
+   "action": "toggle"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "size": 20,
+  "hide": true,
+  "style": {
+   "left": "22.6%",
+   "top": "44.8%"
+  },
+  "entity": "light.beispiel_55"
+ },
+ {
+  "type": "custom:grundriss-icon",
+  "vbw": 820,
+  "su": 36.1,
+  "fu": 27.1,
+  "tap_action": {
+   "action": "popup"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "size": 20,
+  "hide": true,
+  "style": {
+   "left": "36%",
+   "top": "33.3%"
+  },
+  "entity": "switch.beispiel_56",
+  "double_tap_action": {
+   "action": "toggle"
+  },
+  "title": "Lautsprecher",
+  "icon": "mdi:speaker",
+  "values": [
+   "sensor.beispiel_57"
+  ]
+ },
+ {
+  "type": "custom:grundriss-chip",
+  "vbw": 820,
+  "fu": 19.7,
+  "entities": [
+   "sensor.beispiel_58",
+   "sensor.beispiel_59"
+  ],
+  "size": 8,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "style": {
+   "left": "14.6%",
+   "top": "83.9%"
+  }
+ },
+ {
+  "type": "custom:grundriss-icon",
+  "vbw": 820,
+  "su": 36.1,
+  "fu": 27.1,
+  "tap_action": {
+   "action": "toggle"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "size": 20,
+  "hide": false,
+  "style": {
+   "left": "16.5%",
+   "top": "72.4%"
+  },
+  "entity": "light.beispiel_60"
+ },
+ {
+  "type": "custom:grundriss-chip",
+  "vbw": 820,
+  "fu": 19.7,
+  "entities": [
+   "sensor.beispiel_61",
+   "sensor.beispiel_62"
+  ],
+  "size": 8,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "style": {
+   "left": "30.4%",
+   "top": "80.4%",
+   "transform": "translate(0,-50%)"
+  }
+ },
+ {
+  "type": "custom:grundriss-chip",
+  "vbw": 820,
+  "fu": 24.6,
+  "entities": [
+   {
+    "entity": "sensor.beispiel_64",
+    "icon": "mdi:solar-panel"
+   }
+  ],
+  "size": 10,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "style": {
+   "left": "24.4%",
+   "top": "13.8%"
+  }
+ },
+ {
+  "type": "custom:grundriss-chip",
+  "vbw": 820,
+  "fu": 27.1,
+  "entities": [
+   {
+    "entity": "sensor.beispiel_66",
+    "icon": "mdi:solar-panel"
+   }
+  ],
+  "size": 11,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "style": {
+   "left": "63.4%",
+   "top": "8%"
+  }
+ },
+ {
+  "type": "custom:grundriss-chip",
+  "vbw": 820,
+  "fu": 27.1,
+  "entities": [
+   {
+    "entity": "sensor.beispiel_68",
+    "icon": "mdi:solar-panel"
+   }
+  ],
+  "size": 11,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "style": {
+   "left": "82.3%",
+   "top": "8%"
+  }
+ },
+ {
+  "type": "custom:grundriss-chip",
+  "vbw": 820,
+  "fu": 19.7,
+  "entities": [
+   "sensor.beispiel_69",
+   "sensor.beispiel_70",
+   "sensor.beispiel_71"
+  ],
+  "size": 8,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "style": {
+   "left": "93.3%",
+   "top": "27.5%",
+   "transform": "translate(-100%,-50%)"
+  }
+ },
+ {
+  "type": "custom:grundriss-icon",
+  "vbw": 820,
+  "su": 36.1,
+  "fu": 27.1,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "size": 20,
+  "hide": false,
+  "style": {
+   "left": "22.4%",
+   "top": "83.9%"
+  },
+  "entity": "climate.beispiel_72",
+  "icon": "mdi:radiator"
+ },
+ {
+  "type": "custom:grundriss-icon",
+  "vbw": 820,
+  "su": 36.1,
+  "fu": 27.1,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "size": 20,
+  "hide": false,
+  "style": {
+   "left": "30.4%",
+   "top": "73.7%",
+   "transform": "translate(0,-50%)"
+  },
+  "entity": "climate.beispiel_73",
+  "icon": "mdi:radiator"
+ },
+ {
+  "type": "custom:grundriss-icon",
+  "vbw": 820,
+  "su": 36.1,
+  "fu": 27.1,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "size": 20,
+  "hide": false,
+  "style": {
+   "left": "13.4%",
+   "top": "18.4%",
+   "transform": "translate(-50%,0)"
+  },
+  "entity": "climate.beispiel_74",
+  "icon": "mdi:radiator"
+ },
+ {
+  "type": "custom:grundriss-chip",
+  "vbw": 800,
+  "fu": 24,
+  "entities": [
+   "sensor.beispiel_76",
+   {
+    "entity": "switch.beispiel_77",
+    "icon": "mdi:roller-shade"
+   }
+  ],
+  "size": 10,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "style": {
+   "left": "78.4%",
+   "top": "24.4%",
+   "transform": "translate(-100%,-50%)"
+  }
+ },
+ {
+  "type": "custom:grundriss-chip",
+  "vbw": 800,
+  "fu": 24,
+  "entities": [
+   {
+    "entity": "sensor.beispiel_79",
+    "icon": "mdi:solar-power-variant"
+   }
+  ],
+  "size": 10,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "style": {
+   "left": "50%",
+   "top": "9.1%",
+   "transform": "translate(-50%,-100%)"
+  }
+ },
+ {
+  "type": "custom:grundriss-chip",
+  "vbw": 800,
+  "fu": 19.2,
+  "entities": [
+   "sensor.beispiel_80",
+   "sensor.beispiel_81",
+   "sensor.beispiel_82"
+  ],
+  "size": 8,
+  "tap_action": {
+   "action": "more-info"
+  },
+  "hold_action": {
+   "action": "more-info"
+  },
+  "style": {
+   "left": "6.3%",
+   "top": "32.7%",
+   "transform": "translate(0,-50%)"
+  }
+ }
+]

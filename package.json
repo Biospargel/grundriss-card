@@ -1,0 +1,23 @@
+{
+  "name": "grundriss-card",
+  "version": "1.0.0",
+  "description": "Interaktiver Grundriss für Home Assistant: Karten-Elemente für picture-elements plus grafischer Editor",
+  "private": false,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "npm run typecheck && eslint src/editor && npm run test && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.25.0",
+    "eslint": "^9.39.5",
+    "globals": "^17.15.0",
+    "happy-dom": "^18.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.0.0"
+  }
+}

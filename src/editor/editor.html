@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Grundriss-Editor</title>
+<link rel="stylesheet" href="editor.css">
+</head>
+<body>
+<header>
+  <h1>Grundriss-Editor</h1>
+  <nav class="tabs" id="tabs" aria-label="Stockwerk"></nav>
+  <button class="btn" id="addFloor" title="Stockwerk hinzufügen">＋</button>
+  <span class="spacer"></span>
+  <span class="status" id="status">lokal</span>
+  <button class="btn" id="btnConnect">Mit HA verbinden</button>
+  <button class="btn primary" id="btnSave" disabled>In Dashboard speichern</button>
+  <button class="btn" id="btnMore">⋯</button>
+</header>
+<div class="toolbar" role="toolbar" aria-label="Werkzeuge">
+  <button class="btn tool" data-tool="select" aria-pressed="true" title="Auswählen / verschieben (V)">↖ Auswahl</button>
+  <button class="btn tool" data-tool="wall" title="Wand ziehen (W)">▬ Wand</button>
+  <button class="btn tool" data-tool="door" title="Tür setzen (T)">🚪 Tür</button>
+  <button class="btn tool" data-tool="window" title="Fenster setzen (F)">🪟 Fenster</button>
+  <button class="btn tool" data-tool="opening" title="Durchbruch (O)">⬚ Durchbruch</button>
+  <button class="btn tool" data-tool="text" title="Raumname (R)">Aa Text</button>
+  <button class="btn tool" data-tool="stairs" title="Treppe ziehen">☰ Treppe</button>
+  <button class="btn tool" data-tool="area" title="Fläche ziehen">▭ Fläche</button>
+  <button class="btn tool" data-tool="block" title="Block / Schornstein ziehen">■ Block</button>
+  <button class="btn tool" data-tool="line" title="Linie ziehen">╱ Linie</button>
+  <button class="btn tool" data-tool="entity" title="Objekt setzen und Entitäten zuweisen (G)">◉ Objekt</button>
+  <span class="sep"></span>
+  <button class="btn" id="undo" title="Rückgängig (Strg+Z)">↶</button>
+  <button class="btn" id="redo" title="Wiederholen (Strg+Y)">↷</button>
+  <button class="btn" id="zoomIn">＋</button>
+  <button class="btn" id="zoomOut">－</button>
+  <button class="btn" id="zoomFit">Einpassen</button>
+  <span class="sep"></span>
+  <label><input type="checkbox" id="optSnap" checked> Raster</label>
+  <label><input type="checkbox" id="optOrtho" checked> gerade Wände</label>
+  <label><input type="checkbox" id="optDevices" checked> Geräte zeigen</label>
+  <label title="Geräte haften beim Verschieben an Wänden (Shift = frei)"><input type="checkbox" id="optStick" checked> an Wände haften</label>
+</div>
+<main>
+  <div id="stage"><svg id="svg" xmlns="http://www.w3.org/2000/svg"></svg>
+    <div class="fab"><button id="fabUndo" title="Rückgängig (Strg+Z)" aria-label="Rückgängig">↶</button><button id="fabRedo" title="Wiederholen (Strg+Y)" aria-label="Wiederholen">↷</button></div>
+  </div>
+  <aside id="side"></aside>
+</main>
+
+<dialog id="dlgMore">
+  <h3 style="margin-top:0">Mehr</h3>
+  <div class="row" style="margin-bottom:10px">
+    <button class="btn" id="btnExport">Projekt exportieren (JSON)</button>
+    <button class="btn" id="btnImport">Projekt importieren</button>
+    <button class="btn" id="btnSvg">SVG dieses Stockwerks</button>
+    <button class="btn" id="btnCard">Karten-YAML</button>
+    <button class="btn" id="btnLoadHA" disabled>Aus Dashboard laden</button>
+    <button class="btn" id="btnUndoSave" disabled>Letztes Speichern rückgängig</button>
+    <button class="btn danger" id="btnReset">Auf Startstand zurücksetzen</button>
+  </div>
+  <div class="field" style="margin-bottom:8px"><label for="setDash">Dashboard</label><input id="setDash" placeholder="leer = Standard-Dashboard"></div>
+  <div class="field" style="margin-bottom:8px"><label for="setToken">Token</label><input id="setToken" type="password" placeholder="nur nötig, wenn Verbindung sonst nicht klappt (gilt nur für diese Sitzung)"></div>
+  <p class="hint">Ein Langzeit-Token erstellst du im HA-Profil unter „Sicherheit“. Normalerweise brauchst du keins. Es wird nicht gespeichert und gilt nur, bis du den Tab schließt.</p>
+  <textarea id="ioText" spellcheck="false" placeholder="Hier erscheint Export / hier einfügen zum Import"></textarea>
+  <div class="row" style="justify-content:flex-end;margin-top:8px">
+    <button class="btn" id="btnCopy">Kopieren</button>
+    <button class="btn" id="btnApplyImport">Import übernehmen</button>
+    <button class="btn" id="btnClose">Schließen</button>
+  </div>
+</dialog>
+
+<datalist id="entList"></datalist>
+<datalist id="iconList">
+  <option value="mdi:lightbulb"><option value="mdi:ceiling-light"><option value="mdi:floor-lamp"><option value="mdi:outdoor-lamp">
+  <option value="mdi:power-socket-de"><option value="mdi:door"><option value="mdi:window-closed-variant"><option value="mdi:roller-shade">
+  <option value="mdi:thermometer"><option value="mdi:water-percent"><option value="mdi:radiator"><option value="mdi:fridge">
+  <option value="mdi:washing-machine"><option value="mdi:dishwasher"><option value="mdi:server"><option value="mdi:router-wireless">
+  <option value="mdi:solar-panel"><option value="mdi:solar-power-variant"><option value="mdi:home-battery"><option value="mdi:meter-electric">
+  <option value="mdi:motion-sensor"><option value="mdi:water-alert"><option value="mdi:mailbox"><option value="mdi:speaker"><option value="mdi:shower"><option value="mdi:television">
+  <option value="mdi:fridge-outline"><option value="mdi:freezer"><option value="mdi:stove"><option value="mdi:microwave"><option value="mdi:coffee-maker"><option value="mdi:kettle">
+  <option value="mdi:tumble-dryer"><option value="mdi:heat-pump"><option value="mdi:water-boiler"><option value="mdi:ev-station"><option value="mdi:car-electric"><option value="mdi:flash">
+  <option value="mdi:lightning-bolt"><option value="mdi:battery"><option value="mdi:desktop-tower"><option value="mdi:printer"><option value="mdi:fan"><option value="mdi:air-conditioner">
+  <option value="mdi:aquarium"><option value="mdi:lamp"><option value="mdi:sofa"><option value="mdi:bed"><option value="mdi:toilet"><option value="mdi:garage"><option value="mdi:gate">
+  <option value="keins">
+</datalist>
+
+
+<script src="grundriss-editor.js"></script>
+</body>
+</html>
