@@ -1914,6 +1914,8 @@
         el.vert = vert;
         el.tap_action = { action: "more-info", entity: c.cover };
         el.hold_action = { action: "more-info", entity: c.entity || c.cover };
+        el.vbw = vb[2];
+        el.fu = r1(fontU(fl));
       }
       return el;
     });
